@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "ancientesp",
+  "version": "1.0.0",
+  "name": "Ancient Debris ESP",
+  "environment": "client",
+  "entrypoints": { "client": ["com.ancientesp.AncientEspClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
